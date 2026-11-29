@@ -1159,11 +1159,17 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </div>
       <div class="prose" id="d-intra">
         <h2 style="margin-top:0">Intra-action</h2>
-        <p>Tools and users don’t simply interact. They configure one another. Describing a data tool as an instrument that teachers pick up and use treats the teacher and the technology as separate, fixed things that meet only at the moment of use.</p>
-        <p>An intra-active view suggests that practices and understandings of evidence emerge through the relationship itself. The way this tool draws a denominator shapes what educators come to treat as a meaningful pattern. That is the tool configuring its users. Educators’ questions, hesitations, and workarounds then reshape the tool through feedback and revision. That is users configuring the tool.</p>
-        <p>The same applies to the data. A “met” or “not yet met” is not a property sitting inside a student. It is produced by a task, selected criteria, a teacher’s judgement, a recording system, and finally this display. The Explorer’s “How this number was made” panel traces that chain, so educators see the result as made rather than found.</p>
-        <p>In practice this means four commitments. The tool is released as versions, with a revision log that records what prompted each change. The planner asks educators to record alternatives and doubts. A feedback panel lets educators tell the design team where the tool steered them. And formative evaluation looks at how educators’ reasoning changes while they use the tool, not only at whether they finish tasks.</p>
-        <p class="small muted">Terminology note: align the wording of this section with the intra-action reading assigned in ETEC 511 and add its citation before submission.</p>
+        <p>Karen Barad (2003, 2007) introduces <em>intra-action</em> as an alternative to interaction. Interaction assumes two separate things that already exist and then meet. Intra-action starts from the relationship. In Barad’s account, the boundaries and properties of the “parts” become definite only through specific practices, which she calls apparatuses, and agency is something enacted within those practices rather than something a person or object owns.</p>
+        <p>Read through Barad, a classroom result is not a fact waiting inside a student. A “met”, a “not yet met”, or a “missing” comes into being through an apparatus: a task, selected criteria, a teacher’s judgement on a particular day, a recording system, and finally this display. Each part draws a line. The criteria decide what counts as meeting them. The record decides what counts as missing. The display decides whether the denominator is the class or only the students assessed. Barad calls this kind of line an agential cut. Change any cut and a different result appears, even though the same children did the same work.</p>
+        <p>The same thinking applies to the tool and its users. Woolgar (1990) shows how design configures the user. Intra-action goes a step further: neither the “data-literate teacher” nor this tool exists fully formed before they meet. The way the Explorer draws a denominator shapes what educators come to treat as a meaningful pattern. Educators’ questions, hesitations, and workarounds then reshape the tool through feedback and revision. What counts as good evidence use emerges from that relationship, not from either side alone.</p>
+        <h3 class="h4">Where this shows up in the tool</h3>
+        <ul>
+          <li><strong>The cuts are visible.</strong> The Explorer’s “How this number was made” panel traces the apparatus step by step, and the display modes let educators switch the denominator and watch the result change.</li>
+          <li><strong>Missing is its own category.</strong> Missing evidence is shown as no result rather than folded into “not yet met”, because that cut would change what the data says about students.</li>
+          <li><strong>The tool keeps changing with its users.</strong> It is released in versions, and the revision log records what prompted each change, including the walkthroughs with teachers.</li>
+          <li><strong>Reasoning is part of the evidence.</strong> The planner asks for alternative explanations and doubts, the feedback panel asks where the tool steered the user, and formative evaluation looks at how reasoning changes during use, not only at whether tasks are finished.</li>
+        </ul>
+        <p><strong>A limit we acknowledge.</strong> Barad develops intra-action from quantum physics and feminist theory. Applying it to a classroom data tool is our interpretation, and it serves here as a design lens rather than a claim about how the tool works on its own.</p>
       </div>
     </div>
 
@@ -1329,7 +1335,15 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <h2 style="margin-top:0">Accessibility</h2>
         <p>We aimed for WCAG 2.2 AA practices from the start. The site has not had a formal accessibility audit, so we make no compliance claim.</p>
         <p><strong>Built in:</strong> semantic headings and landmarks, a skip link, keyboard access to every control with a visible focus outline, text labels and patterns so colour is never the only cue, a data table beside the chart, announcements when content changes, reduced-motion support, large touch targets, and layouts that reflow on small screens. Text colours were checked against the 4.5:1 contrast ratio and control borders against 3:1, in both light and dark themes.</p>
-        <p style="margin:0"><strong>Not yet verified:</strong> testing with screen readers such as NVDA, JAWS, and VoiceOver, and testing with educators who rely on assistive technology.</p>
+        <p><strong>Checked in Version 1.7:</strong> automated keyboard and screen reader structure checks in Chrome passed 30 of 30, and the axe accessibility engine reported no violations across 24 page states. The checks found one barrier, now fixed: on first load, pressing Tab skipped past the skip link and the first menu items.</p>
+        <details style="margin-bottom:14px">
+          <summary>What the checks covered</summary>
+          <div>
+            <p><strong>Screen reader structure.</strong> Every button, link, field, slider, and menu has an accessible name. Every page has header, navigation, main, and footer landmarks and a single main heading. Each chart bar is announced with its count, the number assessed, the percentage, and missing evidence. Selecting a strand, saving, and adding a class are announced through live regions.</p>
+            <p><strong>Keyboard only.</strong> The skip link, menu, filters, display modes, chart and table views, class picker, upload panel, adding a class, “Add to plan”, Lab modules, sliders, and explanations all work without a mouse. Choosing a page moves focus to its heading. Confirmation dialogs hold focus, close with Escape, and return focus to the button that opened them. Tab reaches every visible Explorer control once and then wraps, so there is no keyboard trap.</p>
+          </div>
+        </details>
+        <p style="margin:0"><strong>Not yet verified:</strong> automated checks read the structure a screen reader uses, but they do not show how it sounds or feels in use. Testing by a person with NVDA, JAWS, or VoiceOver, and testing with educators who rely on assistive technology, has not been done.</p>
       </div>
       <div class="prose">
         <h2 style="margin-top:0">Report a barrier</h2>
@@ -1385,6 +1399,8 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         </ol>
         <h2 id="a-refs">References</h2>
         <div class="refs">
+          <p>Barad, K. (2003). Posthumanist performativity: Toward an understanding of how matter comes to matter. <em>Signs: Journal of Women in Culture and Society, 28</em>(3), 801–831. <a href="https://doi.org/10.1086/345321">https://doi.org/10.1086/345321</a></p>
+          <p>Barad, K. (2007). <em>Meeting the universe halfway: Quantum physics and the entanglement of matter and meaning</em>. Duke University Press.</p>
           <p>Issa, T., &amp; Isaias, P. (2015). Usability and human computer interaction (HCI). In <em>Sustainable design</em> (pp. 19–36). Springer. <a href="https://doi.org/10.1007/978-1-4471-6753-2_2">https://doi.org/10.1007/978-1-4471-6753-2_2</a></p>
           <p>Woolgar, S. (1990). Configuring the user: The case of usability trials. <em>The Sociological Review, 38</em>(1_suppl), 58–99. <a href="https://doi.org/10.1111/j.1467-954X.1990.tb03349.x">https://doi.org/10.1111/j.1467-954X.1990.tb03349.x</a></p>
         </div>
@@ -1396,7 +1412,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
 
 <footer>
   <div class="wrap">
-    <span>School Data to Action, Version 1.6, November 2026. A proof of concept for ETEC 511, University of British Columbia. Not a finished product.</span>
+    <span>School Data to Action, Version 1.7, November 2026. A proof of concept for ETEC 511, University of British Columbia. Not a finished product.</span>
     <span>Sample data is invented. Your data stays on your device. Data informs, and educators decide.</span>
   </div>
 </footer>
@@ -1578,7 +1594,9 @@ function route(moveFocus) {
   if (v === 'school') renderSchool();
   if (v === 'lab') { showModule(S.mod, false); }
   if (moveFocus) { window.scrollTo(0, 0); const h = $('#h-' + v); if (h) h.focus({ preventScroll: true }); }
-  const ac = $(`#nav a[data-v="${v}"]`); if (ac && ac.scrollIntoView) ac.scrollIntoView({ block:'nearest', inline:'nearest' });
+  /* Keep the current page visible in a scrolling menu without scrollIntoView, which would move the browser's keyboard starting point past the skip link. */
+  const ul = $('#nav'), ac = $(`#nav a[data-v="${v}"]`);
+  if (ul && ac && ul.scrollWidth > ul.clientWidth) { const l = ac.offsetLeft - ul.offsetLeft; if (l < ul.scrollLeft || l + ac.offsetWidth > ul.scrollLeft + ul.clientWidth) ul.scrollLeft = Math.max(0, l - 12); }
 }
 window.addEventListener('hashchange', () => route(true));
 function go(v) { if (location.hash === '#' + v) route(true); else location.hash = v; }
@@ -2161,9 +2179,10 @@ const REV = [
   ['1.1', 'Proof of concept table and usability session protocol added.', 'ETEC 511 project instructions.'],
   ['1.2', 'Task and criteria per strand; missing-evidence ranges; prompt notes; reasoning reflection; worked-example notes; on-screen design disclosures; feedback panel; contrast fixes for control borders.', 'Design review of Version 1.1 against the rubric, proposal, and instructor feedback.'],
   ['1.3', 'Statistical accuracy audit: “minimum” labels for whole-class figures, gaps translated into students, test assumptions explained, chance simulation in Module 4, confounding scatter plot and four-way classification in Module 5, transfer questions, explanations for every answer option, and a six-question checklist.', 'Audit of every figure, claim, and lab activity against the dataset and the proposal.'],
-  ['1.6', 'Educators can upload summary counts for their own classes, see patterns with possible next steps they can add to a plan, compare classes in a new School View, and use a Lab that explains instead of grading.', 'Designer review of intended use: teachers and administrators need to work with their own data and leave with actionable next steps.'],
-  ['1.5', 'Design revisions R01 to R06: count-first strand sentences, missing evidence labelled as no result, a context and limitations panel beside the chart, safer saving with restore after clearing, examples under each planner field, an optional context field, a percentage-point calculator, an alternative-explanations activity, and accessibility fixes.', 'Feedback from three practising teachers during guided walkthroughs.'],
   ['1.4', 'Visual refinement: page headers with the learning journey, Full and Essentials guidance, chart and table views, a compact selected-strand panel with a range bar, cleaner axis ticks, a sticky section bar on this page, and consistent headings and spacing.', 'Design review of presentation quality for school leadership and instructor audiences.'],
+  ['1.5', 'Design revisions R01 to R06: count-first strand sentences, missing evidence labelled as no result, a context and limitations panel beside the chart, safer saving with restore after clearing, examples under each planner field, an optional context field, a percentage-point calculator, an alternative-explanations activity, and accessibility fixes.', 'Feedback from three practising teachers during guided walkthroughs.'],
+  ['1.6', 'Educators can upload summary counts for their own classes, see patterns with possible next steps they can add to a plan, compare classes in a new School View, and use a Lab that explains instead of grading.', 'Designer review of intended use: teachers and administrators need to work with their own data and leave with actionable next steps.'],
+  ['1.7', 'Intra-action section grounded in Barad (2003, 2007) and linked to specific features. Keyboard and screen reader structure checks added; a skip-link focus barrier on first load was found and fixed. Accessibility statement updated with what was and was not verified.', 'Scholarly gap identified in project review; planned accessibility verification.'],
   ['2.0', 'To be decided.', '<span class="pend">Pending</span> formative usability sessions.']
 ];
 $('#revRows').innerHTML = REV.map(([a, b, c]) => `<tr><th scope="row" data-l="Version">${a}</th><td data-l="What changed">${b}</td><td data-l="Prompted by">${c}</td></tr>`).join('');
