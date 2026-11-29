@@ -425,6 +425,44 @@ dialog .row{justify-content:flex-end;margin-top:18px}
 .fx>div{padding:0 0 4px 24px}
 .opt{font-size:13px;font-weight:600;color:var(--muted);margin-left:10px;padding:1px 8px;border:1px solid var(--ctl);border-radius:10px}
 @media(max-width:600px){.chain li{flex-wrap:wrap}.chain .w{margin-left:32px;white-space:normal}}
+.srcbar{margin-bottom:24px}
+.srcrow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 22px}
+.src-class select{min-width:14em;width:auto}
+.src-up{margin-left:auto}
+.src-note{margin:12px 0 0}
+.up-panel{margin-top:16px;padding-top:18px;border-top:1px solid var(--line)}
+.up-grid{display:grid;gap:24px}
+@media(min-width:860px){.up-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
+.up-steps{padding-left:1.2em;margin:0 0 14px}
+.up-file{font:15px "Public Sans",sans-serif;max-width:100%;min-height:44px}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;min-height:130px}
+.mycl{list-style:none;margin:0;padding:0}
+.mycl li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ins-grid{display:grid;gap:16px;margin-top:8px}
+@media(min-width:900px){.ins-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ins{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:var(--bg)}
+.ins h3{font-size:17px;margin-bottom:6px}
+.ins .kind{display:inline-block;font-size:12px;font-weight:700;color:var(--ochre-ink);margin-bottom:6px}
+.ins p{font-size:15px}
+.stp{list-style:none;margin:0 0 10px;padding:0}
+.stp li{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.stp li .btn{flex:none}
+.stp .fld{display:block;font-size:13px;color:var(--muted)}
+.cellv{min-width:8.5em}
+.cellv b{font-size:16px;font-variant-numeric:tabular-nums}
+.cellv span{display:block;font-size:13px;color:var(--muted);white-space:nowrap}
+.mbar{height:8px;border-radius:4px;background:color-mix(in srgb,var(--line) 55%,transparent);margin:4px 0;overflow:hidden}
+.mbar i{display:block;height:100%;background:var(--met)}
+.think{margin:22px 0 6px;padding:14px 16px;border-radius:10px;background:var(--sage)}
+.think>p{margin:0 0 6px;font-weight:600}
+.think details{border-color:color-mix(in srgb,var(--ctl) 35%,transparent)}
+.think details:last-of-type{border-bottom:0}
+.think ul{margin:0;padding-left:1.1em}
+.think li{margin-bottom:8px}
+.best{display:inline-block;font-size:12px;font-weight:700;color:var(--teal);margin-right:6px}
+@media(max-width:600px){.src-up{margin-left:0}.stp li{flex-wrap:wrap}}
+.poc{background:color-mix(in srgb,var(--ochre) 18%,var(--bg));border-bottom:1px solid color-mix(in srgb,var(--ochre) 45%,transparent);font-size:14px;line-height:1.45;padding:8px 0;color:var(--ink)}
+.poc-tag{display:inline-block;margin:0 0 12px;padding:3px 12px;border:1.5px solid var(--ochre);border-radius:20px;color:#F3DDBE;font-size:13px;font-weight:700}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 /* Print: only the action plan */
@@ -450,6 +488,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <li><a href="#home" data-v="home">Home</a></li>
         <li><a href="#explorer" data-v="explorer">Evidence Explorer</a></li>
         <li><a href="#planner" data-v="planner">Action Planner</a></li>
+        <li><a href="#school" data-v="school">School View</a></li>
         <li><a href="#lab" data-v="lab">Data Literacy Lab</a></li>
         <li><a href="#design" data-v="design">Design and Usability</a></li>
         <li><a href="#about" data-v="about">About and Resources</a></li>
@@ -457,6 +496,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     </nav>
   </div>
 </header>
+<aside class="poc" aria-label="Proof of concept notice"><div class="wrap"><strong>Proof of concept.</strong> A working prototype built for ETEC 511 at the University of British Columbia, not a finished or supported product. Treat every pattern and next step as a starting point for your own professional judgement.</div></aside>
 
 <main id="main" tabindex="-1">
 
@@ -465,6 +505,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   <div class="hero">
     <div class="wrap">
       <div>
+        <p class="poc-tag">Proof of concept</p>
         <h1 id="h-home" tabindex="-1">School Data to Action</h1>
         <p class="tag">From evidence to informed action.</p>
         <p class="tag2">Explore. Interpret. Reflect. Respond.</p>
@@ -472,7 +513,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <div class="row" style="margin-top:24px">
           <a class="btn ochre" href="#explorer">Get started
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn onDark" href="#lab">Explore the Data Literacy Lab</a>
+          <a class="btn onDark" href="#explorer" data-act="openUpload">Upload your own data</a>
         </div>
       </div>
       <figure class="strip-card" style="margin:0" aria-labelledby="stripCap">
@@ -491,7 +532,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     <h2>A four-stage professional learning journey</h2>
     <p class="muted" style="max-width:66ch">Each stage asks you to slow down at a point where data is often read too quickly. The stages connect, so your observation travels with you into your plan.</p>
     <ol class="journey">
-      <li><a href="#explorer"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Explore the evidence</h3><p>Filter strands, switch between counts and percentages, and check every denominator.</p></a></li>
+      <li><a href="#explorer"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Explore the evidence</h3><p>Upload your class counts or use the sample, then check every denominator.</p></a></li>
       <li><a href="#explorer" data-scroll="prompts"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5M11 8.5v3M11 14h.01"/></svg></span><h3>Interpret critically</h3><p>Separate what you notice from what might explain it, and name what the data cannot show.</p></a></li>
       <li><a href="#planner"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M8.5 10h7M8.5 14h7M8.5 18h4"/></svg></span><h3>Plan a response</h3><p>Connect your observation to a qualified interpretation and a specific teaching adjustment.</p></a></li>
       <li><a href="#planner"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg></span><h3>Review and reflect</h3><p>Set a review date and decide what evidence will tell you whether the response helped.</p></a></li>
@@ -507,13 +548,13 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </div>
       <div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
-        <h3>All data is fictional</h3>
-        <p>Every figure on this site is an invented, aggregated demonstration value for a Grade 3 mathematics class. None of it is EQAO data, report card data, or information about real students.</p>
+        <h3>Your data stays with you</h3>
+        <p>Upload summary counts for a class or a school. Everything is processed in your browser and never sent anywhere. Invented sample data for three Grade 3 classes is ready to explore, and none of it is EQAO or report card data.</p>
       </div>
       <div>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
         <h3>Your judgement leads</h3>
-        <p>Data informs professional judgement. It does not replace it. The tool never ranks students, assigns risk scores, or recommends interventions. You decide what the evidence means and what to try next.</p>
+        <p>Data informs professional judgement. It does not replace it. The tool spots patterns and offers possible next steps, but it never ranks students or assigns risk scores. You decide what the evidence means and which steps to take.</p>
       </div>
     </div>
   </div>
@@ -524,14 +565,50 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   <div class="vhead"><div class="wrap split">
     <div class="vh-main">
       <h1 id="h-explorer" tabindex="-1">Evidence Explorer</h1>
-      <p class="vh-lede">Fictional classroom evidence for selected Grade 3 mathematics criteria. Each strand is one assessment context, not overall achievement in that strand.</p>
-      <p class="small muted vh-note">Demonstration data. Strand names follow the Ontario mathematics curriculum (2020). Tasks, criteria, and results are invented and are not EQAO or provincial results.</p>
+      <p class="vh-lede" id="exLede"></p>
+      <p class="small muted vh-note" id="exNote"></p>
     </div>
     <div class="vh-side"><nav class="steps" aria-label="Learning journey"><ol><li class="on"><a href="#explorer" aria-current="step"><small>Stage 1</small>Explore</a></li><li class="on"><a href="#explorer" data-scroll="prompts"><small>Stage 2</small>Interpret</a></li><li><a href="#planner"><small>Stage 3</small>Plan</a></li><li><a href="#planner" data-scroll="reflectWrap"><small>Stage 4</small>Review</a></li></ol></nav><div class="gsw"><span class="gsw-l" id="gl-x">Guidance</span><div class="seg sm" role="group" aria-labelledby="gl-x"><button type="button" data-act="guide" data-g="full">Full</button><button type="button" data-act="guide" data-g="lean">Essentials</button></div><span class="small muted gsw-n"></span></div></div>
     <div class="stats" id="stats"></div>
   </div></div>
 
   <div class="wrap band">
+    <div class="panel srcbar" id="srcBar">
+      <div class="srcrow">
+        <div class="src-class"><label for="classSel" class="clab">Class</label><select id="classSel"></select></div>
+        <div><span class="clab" id="srcLbl">Data source</span><div class="seg" role="group" aria-labelledby="srcLbl"><button type="button" data-act="src" data-s="sample">Sample data</button><button type="button" data-act="src" data-s="mine">My data (0)</button></div></div>
+        <button type="button" class="btn sm src-up" data-act="toggleUpload" aria-expanded="false" aria-controls="upPanel">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 14V3M5.5 7.5 10 3l4.5 4.5M3 13v3.5h14V13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Upload your data</button>
+      </div>
+      <p class="small muted src-note" id="srcNote"></p>
+      <div id="upPanel" class="up-panel" hidden>
+        <div class="up-grid">
+          <div>
+            <h2 class="ph ph-s">Add a class</h2>
+            <ol class="small up-steps">
+              <li>Download the template. Use one row per strand or subject area.</li>
+              <li>Enter counts only: how many students met the criteria, have not yet met them, and have no evidence.</li>
+              <li>Upload the file or paste its contents, name the class, and add it.</li>
+            </ol>
+            <button type="button" class="btn ghost sm" data-act="dlTemplate">Download CSV template</button>
+            <div class="note small" style="margin-top:14px"><p><strong>Summary counts only.</strong> Never include student names, student numbers, or anything about individual students. Your data is processed and stored only in this browser, on this device. Nothing is sent to a server.</p></div>
+          </div>
+          <div>
+            <div class="row" style="align-items:flex-end;gap:12px">
+              <div style="flex:1;min-width:11em"><label for="upLabel">Class or group name</label><input type="text" id="upLabel" maxlength="40" placeholder="Grade 3, Room 12"></div>
+              <div style="flex:1;min-width:9em"><label for="upPeriod">Reporting period</label><input type="text" id="upPeriod" maxlength="40" placeholder="Winter 2027"></div>
+            </div>
+            <label for="upFile" style="display:block;margin-top:12px">CSV file</label>
+            <input type="file" id="upFile" accept=".csv,text/csv" class="up-file">
+            <label for="upCsv" style="display:block;margin-top:12px">Or paste the CSV</label>
+            <textarea id="upCsv" class="mono" aria-describedby="upMsg" placeholder="area,met,not_yet_met,missing,task&#10;Number,19,5,2,Represent and compare numbers"></textarea>
+            <ul class="msgs" id="upMsg" aria-live="polite"></ul>
+            <button type="button" class="btn sm" data-act="addClass" style="margin-top:10px">Check and add class</button>
+            <div id="myClasses"></div>
+          </div>
+        </div>
+      </div>
+    </div>
     <div id="exGrid">
       <div class="panel" id="exChart">
         <div class="ctrls">
@@ -563,7 +640,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <h2 class="ph" id="chartTitle"></h2>
         <p class="small muted" id="chartSub"></p>
         <div class="ctx" id="ctxStrip">
-          <p><strong>Read this first.</strong> Grade 3 mathematics, Ontario curriculum (2020) strands, Fall 2026, one fictional class of 26. Each strand is a different selected task with its own criteria, so the bars are not a ranking of strands or a measure of overall proficiency. Strands appear in curriculum order.</p>
+          <p id="ctxMain"></p>
           <details><summary>How the numbers are calculated</summary><div>
             <ul>
               <li><strong>% of assessed</strong> = met ÷ (met + not yet met) × 100, rounded to one decimal place.</li>
@@ -573,15 +650,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
               <li>Standard rounding is used, so 6.25 becomes 6.3.</li>
             </ul></div></details>
           <details><summary>Tasks and criteria for every strand</summary><div id="allTasks"></div></details>
-          <details><summary>Limitations of this dataset</summary><div>
-            <ul>
-              <li>One fictional class of 26 in one reporting period.</li>
-              <li>Each strand is one task judged on two selected criteria, and the tasks differ in format and reading load.</li>
-              <li>Mostly the same students appear in every strand, so strands are not independent groups.</li>
-              <li>Reasons for missing evidence are not recorded.</li>
-              <li>No statistical test has been run, so every difference is descriptive.</li>
-              <li>The data cannot show causes, teaching effectiveness, or any one student’s understanding.</li>
-            </ul></div></details>
+          <details><summary>Limitations of this dataset</summary><div><ul id="ctxLim"></ul></div></details>
         </div>
         <div id="chartPane">
           <div class="legend" id="chartLegend"></div>
@@ -628,6 +697,12 @@ dialog .row{justify-content:flex-end;margin-top:18px}
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </div>
+
+    <section class="panel sec" id="insights" aria-labelledby="insH">
+      <h2 class="ph" id="insH">What this data suggests</h2>
+      <p class="small muted" style="max-width:72ch">Patterns found in the areas shown, each with possible next steps. These are options for your professional judgement, not instructions. Nothing is added to your plan unless you choose it.</p>
+      <div id="insList" class="ins-grid"></div>
+    </section>
 
     <div class="cols2 sec" id="interpRow">
       <div class="panel prompts" id="prompts">
@@ -774,6 +849,26 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   </div>
 </section>
 
+<!-- ===================== SCHOOL VIEW ===================== -->
+<section class="view" id="v-school" data-view="school" aria-labelledby="h-school" hidden>
+  <div class="vhead"><div class="wrap split">
+    <div class="vh-main">
+      <p class="crumb">For school and division leaders</p>
+      <h1 id="h-school" tabindex="-1">School View</h1>
+      <p class="vh-lede">Compare classes side by side, see which patterns are shared and which belong to one class, and choose next steps for your school.</p>
+      <p class="small muted vh-note" id="schNote"></p>
+    </div>
+    <div class="vh-side">
+      <div><span class="clab" id="schSrcLbl">Data source</span><div class="seg" role="group" aria-labelledby="schSrcLbl"><button type="button" data-act="src" data-s="sample">Sample data</button><button type="button" data-act="src" data-s="mine">My data (0)</button></div></div>
+      <a class="btn ghost sm" href="#explorer" data-act="openUpload" style="justify-self:start">Upload class data</a>
+    </div>
+    <div class="stats" id="schStats"></div>
+  </div></div>
+  <div class="wrap band">
+    <div id="schBody"></div>
+  </div>
+</section>
+
 <!-- ===================== DATA LITERACY LAB ===================== -->
 <section class="view" id="v-lab" data-view="lab" aria-labelledby="h-lab" hidden>
   <div class="vhead"><div class="wrap split">
@@ -783,9 +878,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       <p class="vh-lede">Six short modules on the statistical ideas that matter most when reading school data. Each takes five to ten minutes and ends with a skill you can use on any data report.</p>
     </div>
     <div class="vh-side">
-      <p class="clab" style="margin:0">Your progress</p>
-      <div class="meter" aria-hidden="true"><i id="labBar"></i></div>
-      <p class="prog" id="labProg" style="margin:0"></p>
+      <p class="small" style="margin:0"><strong>No quizzes, no scores.</strong> Each module explains one idea and lets you try it with sample numbers. Open the explanations whenever they are useful.</p>
     </div>
   </div></div>
 
@@ -822,11 +915,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     <label><input type="radio" name="m1q" value="c">26</label>
     <label><input type="radio" name="m1q" value="d">9</label>
   </fieldset>
-  <button type="button" class="btn" data-act="mcq" data-q="m1q">Check answer</button>
-  <div class="fb" id="fb-m1q" aria-live="polite"></div>
   <fieldset class="mcq" style="margin-top:28px"><legend>Transfer: A school newsletter reports, “Grade 3 math results rose from 62% to 70% this year.” Before interpreting this, what would you want to know? Select all that apply.</legend><div id="m1titems"></div></fieldset>
-  <button type="button" class="btn" data-act="m1transfer">Check my selections</button>
-  <div class="fb" id="fb-m1t" aria-live="polite"></div>
   <div class="take"><h3 class="h4">Takeaway for practice</h3><p>Whenever you see a percentage, find the denominator and say it aloud: “14 of 23”, not just “61%”.</p></div>
 </article>
 
@@ -855,8 +944,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     <label><input type="radio" name="m2q" value="c">Missing evidence can be ignored because it is a small number.</label>
     <label><input type="radio" name="m2q" value="d">The three students should be flagged for intervention.</label>
   </fieldset>
-  <button type="button" class="btn" data-act="mcq" data-q="m2q">Check answer</button>
-  <div class="fb" id="fb-m2q" aria-live="polite"></div>
   <div class="take"><h3 class="h4">Takeaway for practice</h3><p>Report missing evidence beside the rate, for example “14 of 23 met; 3 missing”, and find out why it is missing before interpreting anything.</p></div>
 </article>
 
@@ -890,8 +977,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     <label><input type="radio" name="m3q" value="c">The new teaching strategy worked.</label>
     <label><input type="radio" name="m3q" value="d">Most students in the group improved.</label>
   </fieldset>
-  <button type="button" class="btn" data-act="mcq" data-q="m3q">Check answer</button>
-  <div class="fb" id="fb-m3q" aria-live="polite"></div>
   <div class="take"><h3 class="h4">Takeaway for practice</h3><p>Convert percentage changes back into students. “Up 25 points” in a group of 8 means two students, and that deserves a closer look before it becomes a conclusion.</p></div>
 </article>
 
@@ -911,8 +996,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   <fieldset class="mcq" style="margin-top:18px"><legend>Select every conclusion this data supports, then check.</legend>
     <div id="m4items"></div>
   </fieldset>
-  <button type="button" class="btn" data-act="m4check">Check my selections</button>
-  <div class="fb" id="fb-m4" aria-live="polite"></div>
   <h3 style="margin-top:28px">How far apart would two classes land by chance alone?</h3>
   <p>Suppose every student in both classes had the same chance of meeting the criteria: 73%, the combined rate of 33 out of 45. Results would still vary from class to class. This simulation builds 1,000 pairs of imaginary classes of 22 and 23 students under that assumption and records how far apart each pair lands.</p>
   <button type="button" class="btn" data-act="m4sim">Run 1,000 simulated pairs</button>
@@ -929,8 +1012,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     <label><input type="radio" name="m4q" value="c">It shows that the gap is statistically significant.</label>
     <label><input type="radio" name="m4q" value="d">It shows that the two classes performed the same.</label>
   </fieldset>
-  <button type="button" class="btn" data-act="mcq" data-q="m4q">Check answer</button>
-  <div class="fb" id="fb-m4q" aria-live="polite"></div>
   <div class="take"><h3 class="h4">Takeaway for practice</h3><p>Describe differences precisely, translate them into students, and reserve the word “significant” for results of an actual statistical test.</p></div>
 </article>
 
@@ -960,21 +1041,15 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   </div>
   <h3>Classify each statement</h3>
   <div class="sortq" id="m5items"></div>
-  <button type="button" class="btn" data-act="m5check" style="margin-top:14px">Check my classifications</button>
-  <div class="fb" id="fb-m5" aria-live="polite"></div>
   <fieldset class="mcq" data-q="m5q" style="margin-top:24px"><legend>Knowledge check: What would it take to support the claim that the app raises scores?</legend>
     <label><input type="radio" name="m5q" value="a">A stronger correlation in a larger group of students.</label>
     <label><input type="radio" name="m5q" value="b">A comparison of similar students who did and did not use the app, with factors such as device access kept as similar as possible, repeated across more than one group.</label>
     <label><input type="radio" name="m5q" value="c">Positive comments from parents about the app.</label>
     <label><input type="radio" name="m5q" value="d">Finding the same correlation again next term.</label>
   </fieldset>
-  <button type="button" class="btn" data-act="mcq" data-q="m5q">Check answer</button>
-  <div class="fb" id="fb-m5q" aria-live="polite"></div>
   <h3 style="margin-top:28px">Generating alternative explanations</h3>
   <p>In the Evidence Explorer, 20 of 25 assessed students met the Spatial Sense criteria (80.0%) and 14 of 23 met the Data criteria (60.9%). A colleague says, “Our students are weaker in data.” Which of these could account for some or all of the 19.1-point gap even if that claim were not true?</p>
   <fieldset class="mcq"><legend class="sr">Possible alternative explanations</legend><div id="m5alt"></div></fieldset>
-  <button type="button" class="btn" data-act="m5altcheck">Check my selections</button>
-  <div class="fb" id="fb-m5alt" aria-live="polite"></div>
   <div class="take"><h3 class="h4">Takeaway for practice</h3><p>Before acting on “X goes with Y”, look for a third factor that could drive both, and consider whether Y might lead to X.</p></div>
 </article>
 
@@ -991,8 +1066,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       <p class="small muted" id="m6cov" aria-live="polite"></p>
     </div>
   </div>
-  <button type="button" class="btn" data-act="m6check">Review my selection</button>
-  <div class="fb" id="fb-m6" aria-live="polite"></div>
   <div class="take"><h3 class="h4">Takeaway for practice</h3><p>Before planning a response, gather at least one observation, one conversation, and one piece of student work that bear on the same question.</p></div>
 </article>
 
@@ -1079,10 +1152,10 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <p><strong>Categories and labels.</strong> We use “met criteria”, “not yet met”, and “missing evidence” rather than achievement levels or labels such as “below standard”. “Not yet” signals a point in time rather than a trait of a child.</p>
         <p><strong>Colour.</strong> We avoid red and green, which tend to read as bad and good. Missing evidence is hatched and outlined rather than filled, so it does not look like a low result. Text labels accompany every colour.</p>
         <p><strong>Defaults.</strong> The Explorer opens on student counts rather than percentages so group size is visible first, and it selects the first strand in curriculum order rather than the lowest result, so the tool does not point at a “problem” before the educator has looked.</p>
-        <p><strong>What is left out.</strong> There are no rankings, risk scores, predictions, or automated recommendations. These features would quietly move judgement from the educator to the software.</p>
-        <p><strong>Professional agency.</strong> The tool decides nothing for the educator. It never names a strand as a problem, recommends an intervention, or scores reasoning. Examples are offered under each field but inserted only on request, and an optional field invites context the designers did not anticipate.</p>
+        <p><strong>What is left out.</strong> There are no rankings, risk scores, or predictions. Next steps appear only as options tied to a visible pattern, each with its reason, and nothing enters a plan unless the educator chooses it. Prescribed recommendations would quietly move judgement from the educator to the software.</p>
+        <p><strong>Professional agency.</strong> The tool decides nothing for the educator. It points out patterns and offers possible next steps, but it never chooses one, ranks students, or scores reasoning. Examples are offered under each field but inserted only on request, and an optional field invites context the designers did not anticipate.</p>
         <p><strong>Making the configuration visible.</strong> Educators rarely read a design rationale, so the Explorer and the Planner each include a short disclosure, “Why does this screen look like this?” and “Why the planner asks in this order”, that names these choices where they operate and invites disagreement.</p>
-        <p><strong>This tool configures its users too.</strong> Our prompts, the order of the planner fields, the gentle note that appears when an observation includes “because”, and the request for an alternative explanation all encourage one style of reflective, evidence-informed practice. That is a deliberate choice, and it is also a constraint. One risk is performative compliance: a user might add “may” to an interpretation simply to clear the note, without qualifying the claim. Formative evaluation will check whether the workflow fits how educators actually think or simply trains them to follow our steps.</p>
+        <p><strong>This tool configures its users too.</strong> The suggested next steps do so most directly: by naming some responses, they make others less visible. Our prompts, the order of the planner fields, the gentle note that appears when an observation includes “because”, and the request for an alternative explanation all encourage one style of reflective, evidence-informed practice. That is a deliberate choice, and it is also a constraint. One risk is performative compliance: a user might add “may” to an interpretation simply to clear the note, without qualifying the claim. Formative evaluation will check whether the workflow fits how educators actually think or simply trains them to follow our steps.</p>
       </div>
       <div class="prose" id="d-intra">
         <h2 style="margin-top:0">Intra-action</h2>
@@ -1233,17 +1306,18 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </div>
       <div class="prose">
         <h2 style="margin-top:0">Scope and limitations</h2>
+        <p><strong>This is a proof of concept, not a finished product.</strong> It demonstrates how a data tool could support careful interpretation and planning. A version for everyday school use would need privacy and security review, testing with many more educators, support for real reporting formats, and ongoing maintenance.</p>
         <ul>
-          <li>Version 1 uses one small, fictional Grade 3 mathematics dataset for one reporting period.</li>
+          <li>Sample data covers three invented Grade 3 classes for one reporting period. Educators can upload summary counts for their own classes.</li>
           <li>It does not replace a student information system, store student records, or connect to other software.</li>
-          <li>It does not run statistical tests, make predictions, or recommend interventions.</li>
+          <li>It does not run statistical tests or make predictions. It suggests possible next steps but never chooses for the educator.</li>
           <li>Work is kept in the browser on the device in use. It is not shared between devices or people.</li>
           <li>Three teachers have reviewed it in guided walkthroughs, but no observed usability sessions have taken place yet. See Design and Usability.</li>
         </ul>
         <h2>Ethical considerations</h2>
         <ul>
-          <li>All data is fictional and aggregated. No real student information appears anywhere.</li>
-          <li>Real data should only be used later with permission, following school policies and applicable privacy legislation.</li>
+          <li>Sample data is invented. Uploaded data must be summary counts with no student names or individual information, and it is processed and stored only in the educator’s browser.</li>
+          <li>Educators should follow school policies and applicable privacy legislation when using real class data, even in summary form.</li>
           <li>Nothing typed into this site is sent to any external service.</li>
           <li>The design avoids deficit labels, rankings, and red and green classifications.</li>
         </ul>
@@ -1263,7 +1337,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </div>
     </div>
 
-    <div class="panel sage" style="margin-top:28px"><p style="margin:0"><strong>Fictional data disclosure.</strong> The Fall 2026 values are invented demonstration figures for a class of 26. They are not EQAO results, Ontario report card grades, or data from any real school. EQAO runs a separate provincial assessment of Grade 3 mathematics with its own design and reporting, so nothing on this site should be read as, or compared with, provincial results.</p></div>
+    <div class="panel sage" style="margin-top:28px"><p style="margin:0"><strong>Sample data disclosure.</strong> The sample values are invented figures for three Grade 3 classes in Fall 2026. They are not EQAO results, Ontario report card grades, or data from any real school. EQAO runs a separate provincial assessment of Grade 3 mathematics with its own design and reporting, so nothing on this site should be read as, or compared with, provincial results.</p></div>
 
     <h2 style="margin-top:36px" id="a-dict">Data dictionary</h2>
     <div class="scroll panel" style="padding:0">
@@ -1274,8 +1348,8 @@ dialog .row{justify-content:flex-end;margin-top:18px}
 
     <div class="cols2" style="margin-top:36px">
       <div class="panel" id="a-data">
-        <h2>Fictional dataset</h2>
-        <p class="small muted">The current dataset as CSV. Copy it or download it to edit in a spreadsheet.</p>
+        <h2>Current dataset</h2>
+        <p class="small muted" id="csvNote">The class shown in the Evidence Explorer, as CSV. Copy it or download it to edit in a spreadsheet.</p>
         <pre id="csvOut" tabindex="0" aria-label="Dataset in CSV format"></pre>
         <div class="row">
           <button type="button" class="btn ghost sm" data-act="copyCsv">Copy CSV</button>
@@ -1283,19 +1357,10 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         </div>
       </div>
       <div class="panel">
-        <h2>Update the demonstration dataset</h2>
-        <p class="small muted">Paste fictional CSV with the header <code>strand,met,not_yet_met,missing</code>. The tool checks each row before applying it. Use invented data only.</p>
-        <div class="row" style="gap:14px;align-items:flex-end;margin-bottom:12px">
-          <div><label for="dsClass">Class size</label><br><input type="number" id="dsClass" min="1" max="200" step="1"></div>
-          <div style="flex:1;min-width:10em"><label for="dsPeriod">Reporting period</label><br><input type="text" id="dsPeriod" maxlength="40"></div>
-        </div>
-        <label for="dsCsv">CSV rows</label>
-        <textarea id="dsCsv" style="min-height:160px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px" aria-describedby="dsMsg"></textarea>
-        <ul class="msgs" id="dsMsg" aria-live="polite"></ul>
-        <div class="row" style="margin-top:10px">
-          <button type="button" class="btn sm" data-act="applyData">Check and apply</button>
-          <button type="button" class="btn ghost sm" data-act="restoreData">Restore demo data</button>
-        </div>
+        <h2>Use your own data</h2>
+        <p>Upload summary counts for one or more classes in the Evidence Explorer. The site then shows your data, the patterns in it, and possible next steps. Administrators can compare classes in School View.</p>
+        <p class="small muted">Use counts only, never student names or individual information. Uploaded data stays in this browser on this device.</p>
+        <a class="btn sm" href="#explorer" data-act="openUpload">Upload your data</a>
       </div>
     </div>
 
@@ -1331,8 +1396,8 @@ dialog .row{justify-content:flex-end;margin-top:18px}
 
 <footer>
   <div class="wrap">
-    <span>School Data to Action, Version 1.5, November 2026. ETEC 511 prototype, University of British Columbia.</span>
-    <span>All data is fictional. Data informs, and educators decide.</span>
+    <span>School Data to Action, Version 1.6, November 2026. A proof of concept for ETEC 511, University of British Columbia. Not a finished product.</span>
+    <span>Sample data is invented. Your data stays on your device. Data informs, and educators decide.</span>
   </div>
 </footer>
 
@@ -1372,6 +1437,13 @@ const DEMO = {
       criteria: ['Represents an amount of money in more than one way', 'Calculates the change for a simple purchase'] }
   ]
 };
+const mkSample = (label, classSize, counts) => ({ label, period: 'Fall 2026', classSize,
+  strands: DEMO.strands.map((x, i) => ({ name: x.name, met: counts[i][0], notYet: counts[i][1], missing: counts[i][2], task: x.task, criteria: x.criteria })) });
+const SAMPLE = [
+  Object.assign({ label: 'Grade 3A (sample)' }, DEMO),
+  mkSample('Grade 3B (sample)', 24, [[17, 4, 3], [15, 7, 2], [11, 10, 3], [18, 5, 1], [16, 5, 3]]),
+  mkSample('Grade 3C (sample)', 27, [[22, 4, 1], [18, 6, 3], [15, 8, 4], [21, 4, 2], [14, 9, 4]])
+];
 
 /* =========================================================
    2. STATE AND STORAGE
@@ -1390,7 +1462,9 @@ const S = {
   plan: Object.assign(blankPlan(), saved.plan || {}),
   lab: saved.lab || {},
   mod: [1,2,3,4,5,6].includes(Number(saved.mod)) ? Number(saved.mod) : 1,
-  data: saved.data || null,
+  src: saved.src === 'mine' ? 'mine' : 'sample',
+  mine: Array.isArray(saved.mine) ? saved.mine : (saved.data ? [Object.assign({ label: 'My class' }, saved.data)] : []),
+  cur: Number.isInteger(saved.cur) ? saved.cur : 0,
   pnotes: saved.pnotes && typeof saved.pnotes === 'object' ? saved.pnotes : {},
   reflect: saved.reflect && typeof saved.reflect === 'object' ? saved.reflect : {},
   fb: Object.assign({ part:'', text:'' }, saved.fb || {}),
@@ -1415,7 +1489,10 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
-const D = () => S.data || DEMO;
+const list = () => (S.src === 'mine' && S.mine.length ? S.mine : SAMPLE);
+const isSample = () => list() === SAMPLE;
+const D = () => { const L = list(); if (!(S.cur >= 0 && S.cur < L.length)) S.cur = 0; return L[S.cur]; };
+const ctxLine = () => isSample() ? `Grade 3 mathematics, Ontario curriculum strands, ${D().period}, sample class of ${D().classSize} (invented data)` : `${D().label}, ${D().period}, class of ${D().classSize}`;
 const r1 = x => (Math.round(x * 10) / 10).toFixed(1);
 const WORDS = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
 const word = n => n <= 20 ? WORDS[n] : String(n);
@@ -1489,7 +1566,7 @@ function applyGuide() {
 /* =========================================================
    4. ROUTING
    ========================================================= */
-const VIEWS = { home:'Home', explorer:'Evidence Explorer', planner:'Action Planner', lab:'Data Literacy Lab', design:'Design and Usability', about:'About and Resources' };
+const VIEWS = { home:'Home', explorer:'Evidence Explorer', planner:'Action Planner', school:'School View', lab:'Data Literacy Lab', design:'Design and Usability', about:'About and Resources' };
 function route(moveFocus) {
   let v = location.hash.slice(1);
   if (!VIEWS[v]) v = 'home';
@@ -1498,6 +1575,7 @@ function route(moveFocus) {
   document.title = v === 'home' ? 'School Data to Action' : VIEWS[v] + ' | School Data to Action';
   if (v === 'planner') renderPlanner();
   if (v === 'explorer') renderExplorer();
+  if (v === 'school') renderSchool();
   if (v === 'lab') { showModule(S.mod, false); }
   if (moveFocus) { window.scrollTo(0, 0); const h = $('#h-' + v); if (h) h.focus({ preventScroll: true }); }
   const ac = $(`#nav a[data-v="${v}"]`); if (ac && ac.scrollIntoView) ac.scrollIntoView({ block:'nearest', inline:'nearest' });
@@ -1543,7 +1621,13 @@ function renderExplorer() {
   $('#chartPane').hidden = S.eview !== 'chart'; $('#tablePane').hidden = S.eview !== 'table';
 
   // chart
-  $('#chartTitle').textContent = MODE_TXT[S.mode][0] + ', ' + d.period + ' (fictional data)';
+  const smp = isSample();
+  renderSource();
+  $('#exLede').textContent = smp ? 'Sample classroom evidence for selected Grade 3 mathematics criteria. Each strand is one assessment context, not overall achievement in that strand.' : `Your summary data for ${d.label}, ${d.period}. Each area is one assessment context, not overall achievement in that area.`;
+  $('#exNote').textContent = smp ? 'Sample data: three invented Grade 3 classes. Strand names follow the Ontario mathematics curriculum (2020). Tasks, criteria, and results are invented and are not EQAO or provincial results.' : 'Your data is processed and stored only in this browser on this device. Nothing is sent anywhere.';
+  $('#ctxMain').innerHTML = smp ? `<strong>Read this first.</strong> Grade 3 mathematics, Ontario curriculum (2020) strands, ${esc(d.period)}, one sample class of ${d.classSize}. Each strand is a different selected task with its own criteria, so the bars are not a ranking of strands or a measure of overall proficiency. Strands appear in curriculum order.` : `<strong>Read this first.</strong> ${esc(d.label)}, ${esc(d.period)}, class of ${d.classSize}. Each area may come from a different assessment with its own criteria, so the bars are not a ranking of areas or a measure of overall proficiency.`;
+  $('#ctxLim').innerHTML = (smp ? ['Invented data for one class of ' + d.classSize + ' in one reporting period.', 'Each strand is one task judged on two selected criteria, and the tasks differ in format and reading load.'] : ['Counts only: the data cannot show which students or which criteria are behind each number.', 'Each area may use a different assessment, task, or set of criteria.']).concat(['Mostly the same students appear in every area, so areas are not independent groups.', 'Reasons for missing evidence are not recorded.', 'No statistical test has been run, so every difference is descriptive.', 'The data cannot show causes, teaching effectiveness, or any one student’s understanding.']).map(t => `<li>${esc(t)}</li>`).join('');
+  $('#chartTitle').textContent = MODE_TXT[S.mode][0] + ', ' + d.period + (smp ? ' (sample data)' : '');
   $('#chartSub').textContent = MODE_TXT[S.mode][1];
   $('#chartLegend').innerHTML = '<span><i class="lm"></i>Met criteria</span><span><i class="ly"></i>Not yet met</span>' + (S.mode === 'assessed' ? '' : '<span><i class="lx"></i>Missing evidence (no result)</span>') + (S.mode === 'class' ? '<span><i class="lr"></i>Possible range if missing evidence were known</span>' : '');
   if (!vis.length) {
@@ -1568,7 +1652,7 @@ function renderExplorer() {
   $('#tbody').innerHTML = vis.map(s => `<tr class="${s.name === S.focus ? 'on' : ''}"><th scope="row" data-l="Strand">${esc(s.name)}</th><td class="n" data-l="Met criteria">${s.met}</td><td class="n" data-l="Not yet met">${s.notYet}</td><td class="n" data-l="Missing evidence">${s.missing}</td><td class="n" data-l="Assessed">${assessed(s)}</td><td class="n" data-l="% met of assessed">${assessed(s) ? r1(pctA(s)) + '%' : 'n/a'}</td><td class="n" data-l="% of class met (minimum)">${r1(pctC(s))}%</td></tr>`).join('') || `<tr><td colspan="7">No strands selected.</td></tr>`;
 
   $('#allTasks').innerHTML = all.map(x => `<p style="margin:0 0 8px"><strong>${esc(x.name)}:</strong> ${x.task ? esc(x.task) : 'No task description provided.'}${Array.isArray(x.criteria) && x.criteria.length ? '<br><span class="muted">Criteria: ' + x.criteria.map(esc).join('; ') + '</span>' : ''}</p>`).join('');
-  renderFocus(); renderStems(); renderPrompts();
+  renderFocus(); renderStems(); renderPrompts(); renderInsights();
   $('#obs').value = S.obs; obsNote();
   renderSaveStatus();
 }
@@ -1711,21 +1795,21 @@ function reflectGuide(i) {
 function reflectLines() { return REFLECT.map(([q], i) => [q, S.reflect[i] ? RL[S.reflect[i]] : 'Not answered']); }
 function planText() {
   const p = S.plan;
-  return ['School Data to Action: Instructional Action Plan', `Data context: ${D().period}, fictional Grade 3 mathematics evidence`, '',
+  return ['School Data to Action: Instructional Action Plan', `Data context: ${ctxLine()}`, '',
     ...exportFields().map(([k, label]) => `${label}\n${k === 'review' ? (p.review ? niceDate(p.review) : 'Not yet set') : (p[k].trim() || 'Not yet written')}\n`),
     'Reasoning reflection (self-assessed, not graded)', ...reflectLines().map(([q, a]) => `- ${q} ${a}`), '',
     'Reminder: completing this plan does not establish that the interpretation is valid. Review it against new evidence.'].join('\n');
 }
 function planMd() {
   const p = S.plan;
-  return `# Instructional Action Plan\n\n*School Data to Action. Data context: ${D().period}, fictional Grade 3 mathematics evidence.*\n\n` +
+  return `# Instructional Action Plan\n\n*School Data to Action. Data context: ${ctxLine()}.*\n\n` +
     exportFields().map(([k, label]) => `## ${label}\n\n${k === 'review' ? (p.review ? niceDate(p.review) : 'Not yet set') : (p[k].trim() || '_Not yet written_')}\n`).join('\n') +
     '\n## Reasoning reflection (self-assessed, not graded)\n\n' + reflectLines().map(([q, a]) => `- ${q} **${a}**`).join('\n') + '\n' +
     '\n> Completing this plan does not establish that the interpretation is valid. Review it against new evidence.\n';
 }
 function planInner() {
   const p = S.plan;
-  return `<h2>Instructional Action Plan</h2><p class="small">School Data to Action. Data context: Grade 3 mathematics, Ontario curriculum strands, ${esc(D().period)}, fictional class of ${D().classSize}. Prepared ${esc(niceDate(isoToday()))}.</p>` +
+  return `<h2>Instructional Action Plan</h2><p class="small">School Data to Action. Data context: ${esc(ctxLine())}. Prepared ${esc(niceDate(isoToday()))}.</p>` +
     exportFields().map(([k, label]) => `<h3>${label}</h3><p>${k === 'review' ? esc(p.review ? niceDate(p.review) : 'Not yet set') : esc(p[k].trim() || 'Not yet written')}</p>`).join('') +
     '<h3>Reasoning reflection (self-assessed, not graded)</h3>' + reflectLines().map(([q, a]) => `<p>${esc(q)} <strong>${a}</strong></p>`).join('') +
     '<p class="small"><em>Completing this plan does not establish that the interpretation is valid. Review it against new evidence.</em></p>';
@@ -1746,10 +1830,7 @@ const MODS = [
   [4, 'Patterns versus significance', 'Chance and significance'], [5, 'Correlation and alternative explanations', 'Third factors'], [6, 'Triangulating evidence', 'Choosing sources']
 ];
 function renderLabNav() {
-  $('#mnav').innerHTML = MODS.map(([n, t, sub]) => `<li><button type="button" data-act="mod" data-m="${n}" aria-current="${S.mod === n}"><span class="mn">${n}</span><span>${t}<small>${S.lab['m' + n] ? 'Activity completed' : sub}</small></span></button></li>`).join('');
-  const n = MODS.filter(([n]) => S.lab['m' + n]).length;
-  $('#labProg').textContent = `${n} of 6 module activities completed in this browser.`;
-  $('#labBar').style.width = (n / 6 * 100) + '%';
+  $('#mnav').innerHTML = MODS.map(([n, t, sub]) => `<li><button type="button" data-act="mod" data-m="${n}" aria-current="${S.mod === n}"><span class="mn">${n}</span><span>${t}<small>${sub}</small></span></button></li>`).join('');
 }
 function showModule(n, focus) {
   S.mod = n; saveSoon();
@@ -1986,6 +2067,30 @@ function drawM6() {
 }
 
 /* =========================================================
+   8b. LAB: EXPLAIN, DON'T GRADE
+   ========================================================= */
+function thinkBlock(q, items) {
+  return `<div class="think"><p>Think about it: ${esc(q)}</p><details><summary>See the explanation</summary><div><ul>${items.map(([t, v, fb]) => `<li><strong>${esc(t)}</strong><br><span class="best">${esc(v)}</span>${esc(fb)}</li>`).join('')}</ul></div></details></div>`;
+}
+function swapIn(el, html, removeSel) {
+  el.insertAdjacentHTML('beforebegin', html); el.remove();
+  removeSel.forEach(sel => { const x = document.querySelector(sel); if (x) x.remove(); });
+}
+const strip = (t, re) => t.replace(re, '');
+$$('fieldset.mcq[data-q]').forEach(fs => {
+  const id = fs.dataset.q, Q = MCQ[id]; if (!Q) return;
+  const q = strip(fs.querySelector('legend').textContent.trim(), /^Knowledge check:\s*/);
+  const items = $$('label', fs).map(l => { const v = l.querySelector('input').value; return [l.textContent.trim(), v === Q.ok ? 'Most supported. ' : 'Less supported. ', Q.fb[v]]; });
+  swapIn(fs, thinkBlock(q, items), [`[data-act=mcq][data-q=${id}]`, `#fb-${id}`]);
+});
+swapIn($('#m1titems').closest('fieldset'), thinkBlock('A school newsletter reports, “Grade 3 math results rose from 62% to 70% this year.” What would you want to know before interpreting this?', M1T.map(([t, need, fb]) => [t, need ? 'Worth asking. ' : 'Not needed. ', strip(fb, /^(Essential|Not needed to interpret the change)\.\s*/)])), ['[data-act=m1transfer]', '#fb-m1t']);
+swapIn($('#m4items').closest('fieldset'), thinkBlock('Which of these conclusions does the data support?', M4.map(([t, sup, fb]) => [t, sup ? 'Supported. ' : 'Not supported. ', strip(fb, /^(Supported|Not supported)\.\s*/)])), ['[data-act=m4check]', '#fb-m4']);
+swapIn($('#m5items'), thinkBlock('How would you classify each statement?', M5.map(([t, ans, fb]) => [t, M5L[ans] + '. ', fb])), ['[data-act=m5check]', '#fb-m5']);
+swapIn($('#m5alt').closest('fieldset'), thinkBlock('Which of these could explain some or all of the gap, even if the colleague’s claim were not true?', M5ALT.map(([t, alt, fb]) => [t, alt ? 'Plausible alternative. ' : 'Not an alternative. ', strip(fb, /^Plausible\.\s*/)])), ['[data-act=m5altcheck]', '#fb-m5alt']);
+['[data-act=m6check]', '#fb-m6'].forEach(sel => { const x = $(sel); if (x) x.remove(); });
+function m6explain() { M6.forEach(([, , help, fb], i) => { const c = $('#m6-' + i).checked, f = $('#m6f-' + i); f.className = c ? 'ifb ' + (help ? 'yes' : 'no') : 'ifb'; f.textContent = c ? (help ? 'Useful. ' : 'Limited value. ') + fb : ''; }); }
+
+/* =========================================================
    9. DESIGN AND ABOUT CONTENT
    ========================================================= */
 const FRAME = [
@@ -2028,7 +2133,9 @@ const LOG = [
   ['Counts shown before percentages by default', 'Keeps group size visible before any rate is read.'],
   ['First strand selected by curriculum order, not lowest result', 'Avoids the tool pointing to a “problem” before the educator has looked.'],
   ['No total row and no overall score', 'Strand records overlap and used different tasks, so a total would mislead.'],
-  ['No rankings, risk scores, or recommendations', 'Keeps interpretation and decisions with the educator.'],
+  ['No rankings or risk scores; next steps offered, never prescribed', 'Educators choose which steps, if any, enter their plan, so interpretation and decisions stay with them.'],
+  ['Uploaded data processed only in the browser', 'Summary counts never leave the device, so schools can explore real class data without sending it anywhere.'],
+  ['No quizzes or scores in the Lab', 'The audience is practising educators; revealing reasoning respects their expertise more than marking answers.'],
   ['Task and criteria shown for each strand', 'A user cannot explain a measure they cannot see (US1).'],
   ['Missing evidence shown as a range, never imputed', 'Shows uncertainty honestly without guessing how absent students would have performed (US2).'],
   ['Completeness check kept separate from a reasoning reflection', 'Prevents a finished plan from being mistaken for a sound one.'],
@@ -2041,6 +2148,7 @@ const LOG = [
   ['Chart and table offered as equal views', 'Educators who read numbers more easily than graphics, and screen reader users, get the same information without scrolling past both.']
 ];
 const TENS = [
+  ['Actionable guidance versus professional judgement', 'Each pattern comes with possible next steps and their reasons, but educators choose which to add, and every step can be edited.', 'Whether educators adopt the first suggestion without checking the evidence, and whether named steps crowd out their own ideas.'],
   ['Efficiency versus reflection', 'Prompts, prompt notes, and the reasoning reflection add time. They are optional and collapsible, so the core path stays short.', 'Whether participants find the prompts useful or skip them, and whether skipping changes the quality of their plans.'],
   ['Learnability versus nuance', 'Plain labels (“met”, “not yet met”, “missing evidence”) with definitions nearby, rather than technical terms or achievement levels.', 'Misreadings of labels, especially “not yet met” read as a fixed judgement about a student.'],
   ['Error prevention versus professional judgement', 'Language notes flag causal or certain wording but never block saving or change text.', 'Performative compliance: adding “may” to clear a note without qualifying the claim.'],
@@ -2053,6 +2161,7 @@ const REV = [
   ['1.1', 'Proof of concept table and usability session protocol added.', 'ETEC 511 project instructions.'],
   ['1.2', 'Task and criteria per strand; missing-evidence ranges; prompt notes; reasoning reflection; worked-example notes; on-screen design disclosures; feedback panel; contrast fixes for control borders.', 'Design review of Version 1.1 against the rubric, proposal, and instructor feedback.'],
   ['1.3', 'Statistical accuracy audit: “minimum” labels for whole-class figures, gaps translated into students, test assumptions explained, chance simulation in Module 4, confounding scatter plot and four-way classification in Module 5, transfer questions, explanations for every answer option, and a six-question checklist.', 'Audit of every figure, claim, and lab activity against the dataset and the proposal.'],
+  ['1.6', 'Educators can upload summary counts for their own classes, see patterns with possible next steps they can add to a plan, compare classes in a new School View, and use a Lab that explains instead of grading.', 'Designer review of intended use: teachers and administrators need to work with their own data and leave with actionable next steps.'],
   ['1.5', 'Design revisions R01 to R06: count-first strand sentences, missing evidence labelled as no result, a context and limitations panel beside the chart, safer saving with restore after clearing, examples under each planner field, an optional context field, a percentage-point calculator, an alternative-explanations activity, and accessibility fixes.', 'Feedback from three practising teachers during guided walkthroughs.'],
   ['1.4', 'Visual refinement: page headers with the learning journey, Full and Essentials guidance, chart and table views, a compact selected-strand panel with a range bar, cleaner axis ticks, a sticky section bar on this page, and consistent headings and spacing.', 'Design review of presentation quality for school leadership and instructor audiences.'],
   ['2.0', 'To be decided.', '<span class="pend">Pending</span> formative usability sessions.']
@@ -2071,13 +2180,13 @@ const POC = [
 ];
 $('#pocRows').innerHTML = POC.map(([a, b, c, d]) => `<tr><th scope="row" data-l="Working part">${a}</th><td data-l="General usability">${b}</td><td data-l="Educational usability">${c}</td><td data-l="Realization">${d} <span class="pend">Observed pending</span></td></tr>`).join('');
 const DICT = [
-  ['strand', 'Text', 'Name of the mathematics strand or assessment context.', 'Required. Unique within the dataset.'],
+  ['area', 'Text', 'Name of the strand, subject, or assessment context. A column named strand also works.', 'Required. Unique within the class. 40 characters or fewer.'],
   ['met', 'Whole number', 'Students whose evidence met the selected criteria.', '0 or more.'],
   ['not_yet_met', 'Whole number', 'Students whose available evidence did not yet meet the criteria.', '0 or more.'],
   ['missing', 'Whole number', 'Students with no usable evidence for this context.', '0 or more. Never counted as not met.'],
-  ['class_size', 'Whole number', 'All students in the group, set once for the dataset.', 'met + not_yet_met + missing must equal class_size for every strand.'],
-  ['reporting_period', 'Text', 'When the evidence was gathered.', 'Required, for example Fall 2026.'],
-  ['task', 'Text (optional)', 'A short description of the assessment task for the strand.', 'Set in the DEMO object in the code. Strongly recommended, so users can explain the measure.'],
+  ['class_size', 'Derived', 'All students in the group, worked out from the first row of counts.', 'met + not_yet_met + missing must be the same for every row.'],
+  ['reporting_period', 'Text', 'When the evidence was gathered.', 'Entered when the class is added, for example Winter 2027.'],
+  ['task', 'Text (optional)', 'A short description of the assessment task for the area.', 'Optional upload column. Strongly recommended, so users can explain the measure.'],
   ['criteria', 'List of text (optional)', 'The selected criteria the evidence was judged against.', 'Set in the DEMO object in the code.'],
   ['assessed', 'Derived', 'met + not_yet_met. The denominator for “% of assessed”.', 'Calculated by the tool.'],
   ['pct_met_assessed', 'Derived', 'met ÷ assessed × 100, rounded to one decimal place.', 'Calculated by the tool. Shown as n/a when assessed is 0.']
@@ -2089,33 +2198,163 @@ function csv(d = D()) {
 function renderAbout() {
   const d = D();
   $('#csvOut').textContent = csv();
-  $('#dsClass').value = d.classSize; $('#dsPeriod').value = d.period;
-  $('#dsCsv').value = 'strand,met,not_yet_met,missing\n' + d.strands.map(s => `${s.name},${s.met},${s.notYet},${s.missing}`).join('\n');
+  $('#csvNote').textContent = `${d.label}, as CSV. Copy it or download it to edit in a spreadsheet.`;
 }
-function applyData() {
-  const msgs = [], C = Number($('#dsClass').value), period = $('#dsPeriod').value.trim();
-  if (!Number.isInteger(C) || C < 1 || C > 200) msgs.push('Class size must be a whole number from 1 to 200.');
+/* =========================================================
+   9b. YOUR DATA: SOURCES AND UPLOAD
+   ========================================================= */
+function renderSource() {
+  const L = list(), mine = !isSample();
+  $$('[data-act=src]').forEach(b => { b.setAttribute('aria-pressed', String(b.dataset.s === (mine ? 'mine' : 'sample'))); if (b.dataset.s === 'mine') b.textContent = `My data (${S.mine.length})`; });
+  $('#classSel').innerHTML = L.map((c, i) => `<option value="${i}"${i === S.cur ? ' selected' : ''}>${esc(c.label)}</option>`).join('');
+  $('#srcNote').innerHTML = mine ? `You are viewing <strong>your data</strong>: ${S.mine.length} ${S.mine.length === 1 ? 'class' : 'classes'}, stored only in this browser on this device.` : 'You are viewing <strong>sample data</strong>: three invented Grade 3 classes. Upload summary counts for your own classes to see them here.';
+  $('#myClasses').innerHTML = S.mine.length ? `<p class="clab" style="margin-top:18px">Your classes</p><ul class="mycl">${S.mine.map((c, i) => `<li><span>${esc(c.label)}, ${esc(c.period)}, class of ${c.classSize}, ${c.strands.length} ${c.strands.length === 1 ? 'area' : 'areas'}</span><button type="button" class="btn ghost sm" data-act="removeClass" data-i="${i}" aria-label="Remove ${esc(c.label)}">Remove</button></li>`).join('')}</ul>` : '';
+}
+function parseCSV(text) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(f); rows.push(row); row = []; f = ''; }
+    else f += c;
+  }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  return rows.map(r => r.map(x => x.trim())).filter(r => r.some(x => x !== ''));
+}
+const TEMPLATE = 'area,met,not_yet_met,missing,task\nNumber,19,5,2,Represent and compare three-digit numbers\nAlgebra,16,8,2,Extend a growing pattern and describe the rule\nData,14,9,3,Read a bar graph with a scale of 2\nSpatial Sense,20,5,1,Measure and compare lengths in centimetres\nFinancial Literacy,17,6,3,Calculate change for a simple purchase\n';
+function addClass() {
+  const msgs = [], label = $('#upLabel').value.trim(), period = $('#upPeriod').value.trim();
+  if (!label) msgs.push('Add a class or group name, for example Grade 3, Room 12.');
+  else if (S.mine.some(c => c.label.toLowerCase() === label.toLowerCase())) msgs.push(`You already have a class called “${label}”. Use a different name or remove the existing one.`);
   if (!period) msgs.push('Add a reporting period, for example Winter 2027.');
-  const lines = $('#dsCsv').value.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
-  if (!lines.length || !/^strand\s*,\s*met\s*,\s*not_yet_met\s*,\s*missing/i.test(lines[0])) msgs.push('The first line must be the header: strand,met,not_yet_met,missing');
-  const rows = [], names = new Set();
-  lines.slice(1).forEach((l, i) => {
-    const c = l.split(',').map(x => x.trim()), n = i + 2;
-    if (c.length < 4) { msgs.push(`Line ${n} needs four values: strand, met, not_yet_met, missing.`); return; }
-    const [name, ...nums] = c, v = nums.slice(0, 3).map(Number);
-    if (!name || name.length > 40) { msgs.push(`Line ${n}: the strand name is missing or longer than 40 characters.`); return; }
-    if (names.has(name.toLowerCase())) { msgs.push(`Line ${n}: “${name}” appears more than once.`); return; }
-    if (v.some(x => !Number.isInteger(x) || x < 0)) { msgs.push(`Line ${n}: met, not_yet_met, and missing must be whole numbers of 0 or more.`); return; }
-    if (Number.isInteger(C) && v[0] + v[1] + v[2] !== C) { msgs.push(`Line ${n}: ${name} adds up to ${v[0] + v[1] + v[2]}, but the class size is ${C}. Each strand must account for every student once.`); return; }
-    names.add(name.toLowerCase()); const demo = DEMO.strands.find(x => x.name.toLowerCase() === name.toLowerCase());
-    rows.push(Object.assign({ name, met: v[0], notYet: v[1], missing: v[2] }, demo && demo.met + demo.notYet + demo.missing === C ? { task: demo.task, criteria: demo.criteria } : {}));
+  const rows = parseCSV($('#upCsv').value);
+  const head = (rows[0] || []).map(h => h.toLowerCase().replace(/\s+/g, '_'));
+  const ix = k => head.findIndex(h => k.includes(h));
+  const iA = ix(['area', 'strand', 'subject']), iM = ix(['met']), iN = ix(['not_yet_met', 'not_yet', 'notyet']), iX = ix(['missing', 'missing_evidence']), iT = ix(['task', 'description']);
+  if (!rows.length) msgs.push('Upload a CSV file or paste its contents.');
+  else if ([iA, iM, iN, iX].some(i => i < 0)) msgs.push('The first row must name the columns: area, met, not_yet_met, missing. A task column is optional. Download the template to see the layout.');
+  const out = [], names = new Set(); let size = null;
+  if (!msgs.some(m => m.startsWith('The first row')) && rows.length) rows.slice(1).forEach((r, i) => {
+    const n = i + 2, name = (r[iA] || '').trim(), v = [r[iM], r[iN], r[iX]].map(x => Number(x));
+    if (!name) { msgs.push(`Row ${n}: the area name is missing.`); return; }
+    if (name.length > 40) { msgs.push(`Row ${n}: “${name.slice(0, 20)}…” is longer than 40 characters.`); return; }
+    if (names.has(name.toLowerCase())) { msgs.push(`Row ${n}: “${name}” appears more than once.`); return; }
+    if (v.some(x => !Number.isInteger(x) || x < 0)) { msgs.push(`Row ${n}: met, not_yet_met, and missing must be whole numbers of 0 or more.`); return; }
+    const tot = v[0] + v[1] + v[2];
+    if (tot < 1 || tot > 500) { msgs.push(`Row ${n}: ${name} adds up to ${tot}. Each row should total the number of students in the class.`); return; }
+    if (size === null) size = tot; else if (tot !== size) { msgs.push(`Row ${n}: ${name} adds up to ${tot}, but earlier rows add up to ${size}. Each row must account for every student once.`); return; }
+    names.add(name.toLowerCase());
+    const task = iT >= 0 ? (r[iT] || '').trim().slice(0, 200) : '';
+    out.push(Object.assign({ name, met: v[0], notYet: v[1], missing: v[2] }, task ? { task } : {}));
   });
-  if (!rows.length && !msgs.length) msgs.push('Add at least one strand row under the header.');
-  if (rows.length > 10) msgs.push('Use 10 strands or fewer so the chart stays readable.');
-  const ul = $('#dsMsg');
+  if (rows.length > 1 && !out.length && !msgs.length) msgs.push('Add at least one row of counts under the column names.');
+  if (rows.length === 1 && !msgs.length) msgs.push('Add at least one row of counts under the column names.');
+  if (out.length > 12) msgs.push('Use 12 areas or fewer so the chart stays readable.');
+  const ul = $('#upMsg');
   if (msgs.length) { ul.innerHTML = msgs.map(m => `<li>${esc(m)}</li>`).join(''); return; }
-  S.data = { period, classSize: C, strands: rows }; S.filters = null; S.focus = null; persist(); renderAbout();
-  ul.innerHTML = `<li class="ok">Dataset applied: ${rows.length} ${rows.length === 1 ? 'strand' : 'strands'}, class of ${C}, ${esc(period)}. The Evidence Explorer now uses it. Remember to keep all data fictional.</li>`;
+  S.mine.push({ label, period, classSize: size, strands: out });
+  S.src = 'mine'; S.cur = S.mine.length - 1; S.filters = null; S.focus = null; persist();
+  $('#upLabel').value = ''; $('#upCsv').value = ''; $('#upFile').value = '';
+  renderExplorer(); renderAbout();
+  $('#upMsg').innerHTML = `<li class="ok">Added ${esc(label)}: ${out.length} ${out.length === 1 ? 'area' : 'areas'}, class of ${size}. The Explorer now shows it.${S.mine.length > 1 ? ' Compare your classes in School View.' : ' Add more classes to compare them in School View.'}</li>`;
+  announce(`Added ${label}. The Explorer now shows your data.`);
+}
+
+/* =========================================================
+   9c. PATTERNS AND POSSIBLE NEXT STEPS
+   ========================================================= */
+const FIELD_NAME = { obs:'Observation', interp:'Qualified interpretation', alt:'Alternative explanation', evid:'Additional evidence', resp:'Instructional response', evalr:'Evaluation of the response' };
+const IDEAS = {
+  number: 'Use base-ten materials and number lines to represent and compare numbers, then have students explain how they know which is greater.',
+  algebra: 'Build and extend growing patterns with tiles, and have students describe the pattern rule in words before predicting later terms.',
+  data: 'Read a graph together with a think-aloud that focuses on the scale, then have partners pose and answer questions about data the class collects.',
+  'spatial sense': 'Have students measure real objects with standard units, estimate first, and compare their estimates with the measurements.',
+  'financial literacy': 'Use play coins and bills in role-play purchases so students practise representing amounts and making change.'
+};
+const idea = name => IDEAS[name.toLowerCase()] || `Revisit the ${name} concept with concrete materials or visuals, model your thinking aloud, then have students explain theirs.`;
+let STEPS = [], CARDS = [];
+const pctTxt = s => `${s.met} of ${assessed(s)} (${r1(pctA(s))}%)`;
+const studEq = (gap, a1, a2) => { const x = Math.round(Math.min(gap / (100 / a1), gap / (100 / a2))), y = Math.round(Math.max(gap / (100 / a1), gap / (100 / a2))); return x === y ? `about ${x} ${x === 1 ? 'student' : 'students'}` : `about ${x} to ${y} students`; };
+function classInsights(d, areas) {
+  const C = d.classSize, out = [], withA = areas.filter(s => assessed(s) > 0);
+  const missHi = areas.filter(s => s.missing / C >= 0.1);
+  if (missHi.length) out.push({ kind: 'Missing evidence', title: missHi.length === 1 ? `${missHi[0].missing} students have no evidence in ${missHi[0].name}` : `Missing evidence is high in ${missHi.length} areas`,
+    detail: missHi.map(s => `${s.name}: ${s.missing} of ${C} students (${r1(s.missing / C * 100)}%), so the class-wide result could be anywhere from ${r1(s.met / C * 100)}% to ${r1((s.met + s.missing) / C * 100)}%.`).join(' '),
+    steps: [['evid', 'Find out why evidence is missing (absence, a recent arrival, incomplete work, or an accommodation in progress) before interpreting these results.'], ['resp', `Plan a short catch-up opportunity so students without evidence can show their learning on the same criteria${missHi.length === 1 ? ' in ' + missHi[0].name : ''}.`]] });
+  let lo = null, hi = null, gap = 0;
+  if (withA.length > 1) {
+    lo = withA.reduce((a, b) => pctA(b) < pctA(a) ? b : a); hi = withA.reduce((a, b) => pctA(b) > pctA(a) ? b : a); gap = pctA(hi) - pctA(lo);
+    const eq = studEq(gap, assessed(lo), assessed(hi));
+    if (gap >= 10) out.push({ kind: 'Lowest area', title: `${lo.name} has the lowest share meeting the criteria`, area: lo,
+      detail: `${pctTxt(lo)} met the ${lo.name} criteria, compared with ${pctTxt(hi)} in ${hi.name}. The gap is ${r1(gap)} percentage points, ${eq} in groups of this size, and the areas may have used different tasks.`,
+      steps: [['evid', `Review student work from the ${lo.name} assessment to see which criterion was not yet met.`], ['evid', `Talk briefly with three to five students about how they approached the ${lo.name} task.`], ['alt', `Check whether the format or reading load of the ${lo.name} task, rather than the concept, affected results.`], ['resp', idea(lo.name)]] });
+    else out.push({ kind: 'Close results', title: 'Results are close across areas',
+      detail: `The highest and lowest areas differ by ${r1(gap)} percentage points, ${eq}. A difference this small is weak grounds for choosing a priority.`,
+      steps: [['evid', 'Choose a focus from classroom observations and student work rather than from this comparison alone.']] });
+  }
+  areas.filter(s => assessed(s) > 0 && s !== lo && s.notYet >= 5 && s.notYet / assessed(s) >= 0.3).forEach(s => out.push({ kind: 'Group to support', title: `${s.notYet} students have not yet met the ${s.name} criteria`, area: s,
+    detail: `That is ${s.notYet} of ${assessed(s)} assessed students (${r1(s.notYet / assessed(s) * 100)}%), a group large enough to plan for directly.`,
+    steps: [['resp', `Group the ${s.notYet} students by the criterion they have not yet met and plan short small-group lessons.`], ['resp', idea(s.name)], ['evalr', `Reassess the same ${s.name} criteria after instruction to judge whether the response helped.`]] }));
+  areas.filter(s => assessed(s) >= 5 && pctA(s) >= 85 && s.missing / C < 0.1).forEach(s => out.push({ kind: 'Strength', title: `Most students met the ${s.name} criteria`, area: s,
+    detail: `${pctTxt(s)} met them. This is a strength to build on.`,
+    steps: [['resp', `Offer extension tasks that deepen ${s.name} for students who met the criteria.`], ['alt', `Check whether the ${s.name} criteria were demanding enough to show growth.`]] }));
+  const small = withA.filter(s => assessed(s) < 15);
+  if (small.length) out.push({ kind: 'Small groups', title: 'Some results rest on small groups',
+    detail: small.map(s => `${s.name}: ${assessed(s)} assessed, so one student moves the result by ${r1(100 / assessed(s))} points.`).join(' '),
+    steps: [['evid', 'Gather more evidence before acting on percentages from small groups.']] });
+  return out;
+}
+function cardHTML(c, ci) {
+  const steps = c.steps.map(([f, t]) => { const k = STEPS.push([f, t]) - 1; return `<li><span>${esc(t)}<span class="fld">Adds to: ${FIELD_NAME[f]}</span></span><button type="button" class="btn ghost sm" data-act="addStep" data-i="${k}" aria-label="Add to plan: ${esc(t)}">Add to plan</button></li>`; }).join('');
+  return `<article class="ins"><span class="kind">${esc(c.kind)}</span><h3>${esc(c.title)}</h3><p>${esc(c.detail)}</p><p class="clab" style="margin:8px 0 2px">Possible next steps</p><ul class="stp">${steps}</ul><button type="button" class="linkbtn" data-act="useObs" data-i="${ci}">Use this as my observation</button></article>`;
+}
+function renderInsights() {
+  STEPS = []; CARDS = [];
+  const vis = visible();
+  if (!vis.length) { $('#insList').innerHTML = '<p class="muted">Choose at least one area to see patterns.</p>'; return; }
+  CARDS = classInsights(D(), vis);
+  $('#insList').innerHTML = CARDS.length ? CARDS.map(cardHTML).join('') : '<p class="muted">No notable patterns in the areas shown. Results are complete and broadly similar.</p>';
+}
+function schoolInsights(L) {
+  const out = [], names = [...new Set(L.flatMap(c => c.strands.map(s => s.name)))];
+  const lows = L.map(c => { const w = c.strands.filter(s => assessed(s) > 0); return w.length ? w.reduce((a, b) => pctA(b) < pctA(a) ? b : a).name : null; });
+  names.forEach(n => {
+    const k = lows.filter(x => x === n).length;
+    if (L.length > 1 && k >= 2 && k / L.length > 0.5) out.push({ kind: 'Shared pattern', title: `${n} is the lowest area in ${k} of ${L.length} classes`,
+      detail: L.map(c => { const s = c.strands.find(x => x.name === n); return s ? `${c.label}: ${pctTxt(s)}` : null; }).filter(Boolean).join('. ') + '.',
+      steps: [['evid', `Bring teachers together to look at student work from the ${n} assessment and agree on what meeting the criteria looks like.`], ['alt', `Check whether the shared ${n} task or its criteria, rather than learning, explain the pattern.`], ['resp', `Plan shared resources or a short professional learning focus on teaching ${n}.`]] });
+  });
+  names.forEach(n => L.forEach(c => {
+    const s = c.strands.find(x => x.name === n); if (!s || !assessed(s)) return;
+    const others = L.filter(o => o !== c).map(o => o.strands.find(x => x.name === n)).filter(x => x && assessed(x));
+    if (others.length < 1) return;
+    const avg = others.reduce((t, x) => t + pctA(x), 0) / others.length, diff = pctA(s) - avg;
+    if (Math.abs(diff) >= 12) out.push({ kind: 'One class differs', title: `${c.label} differs from the other classes in ${n}`,
+      detail: `${c.label}: ${pctTxt(s)}, which is ${r1(Math.abs(diff))} percentage points ${diff < 0 ? 'below' : 'above'} the other classes’ average of ${r1(avg)}%. This is a question to explore, not a measure of teaching quality.`,
+      steps: [['evid', `Talk with the ${c.label} teacher about the ${n} task, its timing, and the criteria used before drawing conclusions.`], ['alt', `Compare the ${n} tasks and criteria used across classes, since differences in assessment can explain the gap.`]] });
+  }));
+  const tot = L.reduce((t, c) => t + c.classSize, 0);
+  names.forEach(n => { const m = L.reduce((t, c) => t + ((c.strands.find(x => x.name === n) || {}).missing || 0), 0); if (m / tot >= 0.1) out.push({ kind: 'Missing evidence', title: `${m} students have no ${n} evidence across classes`,
+    detail: `That is ${r1(m / tot * 100)}% of ${tot} students. School-level results for ${n} are uncertain until the reasons are known.`,
+    steps: [['evid', `Ask teachers why ${n} evidence is missing and whether a common pattern, such as timing or attendance, explains it.`], ['resp', `Plan catch-up assessment windows so every student can show their ${n} learning.`]] }); });
+  return out;
+}
+function renderSchool() {
+  renderSource();
+  const L = list(), smp = isSample(), names = [...new Set(L.flatMap(c => c.strands.map(s => s.name)))];
+  $('#schNote').textContent = smp ? 'Sample data: three invented Grade 3 classes that used the same tasks and criteria.' : 'Your uploaded classes. Data is stored only in this browser on this device.';
+  const tot = L.reduce((t, c) => t + c.classSize, 0), miss = L.reduce((t, c) => t + c.strands.reduce((u, s) => u + s.missing, 0), 0);
+  $('#schStats').innerHTML = [[L.length, L.length === 1 ? 'Class' : 'Classes'], [tot, 'Students across classes'], [names.length, 'Areas reported'], [miss, 'Missing evidence records']].map(([b, t]) => `<div class="stat"><b>${b}</b><span>${t}</span></div>`).join('');
+  STEPS = []; CARDS = [];
+  if (L.length < 2) { $('#schBody').innerHTML = `<div class="panel"><h2 class="ph">Add another class to compare</h2><p>School View compares two or more classes. You have uploaded ${L.length}. Add more in the Evidence Explorer, or switch to the sample data to see how it works.</p><div class="row"><a class="btn sm" href="#explorer" data-act="openUpload">Upload another class</a><button type="button" class="btn ghost sm" data-act="src" data-s="sample">View sample data</button></div></div>`; return; }
+  const head = `<thead><tr><th scope="col">Area</th>${L.map(c => `<th scope="col">${esc(c.label)}<br><span class="small muted" style="font-weight:500">class of ${c.classSize}</span></th>`).join('')}</tr></thead>`;
+  const body = names.map(n => `<tr><th scope="row">${esc(n)}</th>${L.map(c => { const s = c.strands.find(x => x.name === n); if (!s) return '<td class="muted small">Not reported</td>'; const a = assessed(s); return `<td><div class="cellv"><b>${a ? r1(pctA(s)) + '%' : 'n/a'}</b><span>${s.met} of ${a} assessed</span><div class="mbar" aria-hidden="true"><i style="width:${a ? pctA(s) : 0}%"></i></div><span>${s.missing} missing</span></div></td>`; }).join('')}</tr>`).join('');
+  CARDS = schoolInsights(L);
+  $('#schBody').innerHTML = `<div class="panel"><h2 class="ph" id="schTitle">Share of assessed students meeting the criteria, by class</h2><p class="small muted" style="max-width:72ch">Each cell shows met ÷ assessed students, with missing evidence below. Classes may differ in size, tasks, and timing, so treat differences as questions to explore, not verdicts.</p><div class="scroll" tabindex="0" role="region" aria-labelledby="schTitle"><table>${head}<tbody>${body}</tbody></table></div></div>
+  <section class="panel sec" aria-labelledby="schInsH"><h2 class="ph" id="schInsH">What the school data suggests</h2><p class="small muted" style="max-width:72ch">Patterns across classes, each with possible next steps for leadership. These are options for your judgement. Nothing is added to a plan unless you choose it.</p><div class="ins-grid">${CARDS.length ? CARDS.map(cardHTML).join('') : '<p class="muted">No shared or class-specific patterns stand out.</p>'}</div></section>
+  <div class="note sec"><p><strong>Use with care.</strong> Class comparisons are not measures of teaching quality. Differences in class size, task, timing, and missing evidence all shape these numbers. Share them with teachers as a starting point for conversation.</p></div>`;
 }
 
 /* =========================================================
@@ -2286,12 +2525,41 @@ const ACT = {
   },
   copyProto() { copyText($('#d-proto').innerText.replace(/\n?Copy protocol[\s\S]*$/, '').trim(), $('#protoBox')); },
   dlCsv() { saveFile('school-data-to-action-fictional.csv', csv(), 'text/csv'); },
-  applyData() { applyData(); },
-  async restoreData() {
-    if (!S.data) { $('#dsMsg').innerHTML = '<li class="ok">The demonstration data is already in use.</li>'; renderAbout(); return; }
-    const r = await ask('Restore the demonstration data?', 'Your edited dataset will be replaced by the original fictional Fall 2026 values.', [{ v:'ok', label:'Restore' }]);
+  src(t) {
+    if (t.dataset.s === 'mine' && !S.mine.length) { go('explorer'); setTimeout(() => ACT.toggleUpload(null, true), 60); toast('Upload a class first. Your data will appear under My data.'); return; }
+    S.src = t.dataset.s; S.cur = 0; S.filters = null; S.focus = null; persist();
+    renderExplorer(); renderAbout(); if (!$('#v-school').hidden) renderSchool();
+    announce(t.dataset.s === 'mine' ? 'Showing your data.' : 'Showing sample data.');
+  },
+  toggleUpload(t, forceOpen) {
+    const p = $('#upPanel'), b = $('[data-act=toggleUpload]'), open = forceOpen ? true : p.hidden;
+    p.hidden = !open; b.setAttribute('aria-expanded', String(open));
+    if (open) { scrollToEl($('#srcBar')); $('#upLabel').focus({ preventScroll:true }); }
+  },
+  openUpload() { go('explorer'); setTimeout(() => ACT.toggleUpload(null, true), 80); },
+  dlTemplate() { saveFile('school-data-to-action-template.csv', TEMPLATE, 'text/csv'); },
+  addClass() { addClass(); },
+  async removeClass(t) {
+    const i = Number(t.dataset.i), c = S.mine[i]; if (!c) return;
+    const r = await ask(`Remove ${c.label}?`, 'Its counts will be deleted from this browser. This cannot be undone.', [{ v:'ok', label:'Remove class' }]);
     if (!r) return;
-    S.data = null; S.filters = null; S.focus = null; persist(); renderAbout(); $('#dsMsg').innerHTML = '<li class="ok">Demonstration data restored.</li>';
+    S.mine.splice(i, 1); if (!S.mine.length) S.src = 'sample'; S.cur = 0; S.filters = null; S.focus = null; persist(); renderExplorer(); renderAbout();
+    announce(`${c.label} removed.`);
+  },
+  addStep(t) {
+    const st = STEPS[Number(t.dataset.i)]; if (!st) return;
+    const [f, txt] = st, cur = S.plan[f].trim();
+    if (cur.includes(txt)) { toast(`This step is already in ${FIELD_NAME[f]}.`); return; }
+    S.plan[f] = cur ? cur + '\n\n' + txt : txt; persist();
+    t.textContent = 'Added'; t.setAttribute('aria-label', 'Added to plan');
+    toast(`Added to your plan under ${FIELD_NAME[f]}. Edit it in the Action Planner.`);
+  },
+  useObs(t) {
+    const c = CARDS[Number(t.dataset.i)]; if (!c) return;
+    const txt = `${c.title}. ${c.detail}`, cur = S.obs.trim();
+    S.obs = cur && !cur.includes(txt) ? cur + '\n\n' + txt : txt; persist();
+    if (!$('#v-explorer').hidden) { $('#obs').value = S.obs; obsNote(); }
+    toast('Added to your observation in the Evidence Explorer.');
   }
 };
 document.addEventListener('click', e => {
@@ -2302,6 +2570,15 @@ document.addEventListener('click', e => {
   e.preventDefault(); ACT[t.dataset.act](t, e);
 });
 $('#skipLink').addEventListener('click', e => { e.preventDefault(); $('#main').focus(); });
+$('#classSel').addEventListener('change', e => { S.cur = Number(e.target.value); S.filters = null; S.focus = null; persist(); renderExplorer(); renderAbout(); announce(`Showing ${D().label}.`); });
+$('#upFile').addEventListener('change', e => {
+  const f = e.target.files && e.target.files[0]; if (!f) return;
+  if (f.size > 200000) { $('#upMsg').innerHTML = '<li>That file is larger than expected for summary counts. Check that it contains only area totals.</li>'; return; }
+  const rd = new FileReader();
+  rd.onload = () => { $('#upCsv').value = String(rd.result); if (!$('#upLabel').value) $('#upLabel').value = f.name.replace(/\.csv$/i, '').slice(0, 40); $('#upMsg').innerHTML = '<li class="ok">File loaded. Check the name and period, then add the class.</li>'; };
+  rd.onerror = () => { $('#upMsg').innerHTML = '<li>The file could not be read. Try pasting its contents instead.</li>'; };
+  rd.readAsText(f);
+});
 $('#obs').addEventListener('input', e => { S.obs = e.target.value; saveSoon(); obsNote(); });
 FIELDS.forEach(([k, , id]) => {
   const el = $('#' + id);
@@ -2326,7 +2603,7 @@ $$('.take').forEach(t => { const p = document.createElement('p'); p.style.margin
 ['m1met', 'm1n'].forEach(id => $('#' + id).addEventListener('input', () => { m1(); }));
 $('#m2miss').addEventListener('input', m2);
 $('#m3n').addEventListener('input', m3);
-$('#m6items').addEventListener('change', drawM6);
+$('#m6items').addEventListener('change', () => { drawM6(); m6explain(); });
 $('#m5tog').addEventListener('change', m5);
 $('#mnav').addEventListener('keydown', e => {
   if (!['ArrowDown','ArrowUp','ArrowRight','ArrowLeft'].includes(e.key)) return;
