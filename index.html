@@ -461,8 +461,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
 .think li{margin-bottom:8px}
 .best{display:inline-block;font-size:12px;font-weight:700;color:var(--teal);margin-right:6px}
 @media(max-width:600px){.src-up{margin-left:0}.stp li{flex-wrap:wrap}}
-.poc{background:color-mix(in srgb,var(--ochre) 18%,var(--bg));border-bottom:1px solid color-mix(in srgb,var(--ochre) 45%,transparent);font-size:14px;line-height:1.45;padding:8px 0;color:var(--ink)}
-.poc-tag{display:inline-block;margin:0 0 12px;padding:3px 12px;border:1.5px solid var(--ochre);border-radius:20px;color:#F3DDBE;font-size:13px;font-weight:700}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 /* Print: only the action plan */
@@ -496,7 +494,6 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     </nav>
   </div>
 </header>
-<aside class="poc" aria-label="Proof of concept notice"><div class="wrap"><strong>Proof of concept.</strong> A working prototype built for ETEC 511 at the University of British Columbia, not a finished or supported product. Treat every pattern and next step as a starting point for your own professional judgement.</div></aside>
 
 <main id="main" tabindex="-1">
 
@@ -505,7 +502,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   <div class="hero">
     <div class="wrap">
       <div>
-        <p class="poc-tag">Proof of concept</p>
+        
         <h1 id="h-home" tabindex="-1">School Data to Action</h1>
         <p class="tag">From evidence to informed action.</p>
         <p class="tag2">Explore. Interpret. Reflect. Respond.</p>
@@ -1179,7 +1176,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <div>
           <h2>Tell the design team</h2>
           <p>This is how users reshape the tool. Note where it helped, where it steered you, or where it got in the way.</p>
-          <p class="small muted">Your note stays in this browser and is never sent anywhere. Copy it and share it with the team through your usual channel. Do not include names or information about real students or colleagues. Notes written during a usability session are private session notes and are not published.</p>
+          <p class="small muted">Your note stays in this browser and is never sent anywhere. Copy it and share it with the site’s creator. Do not include names or information about real students or colleagues. Notes written during a usability session are private session notes and are not published.</p>
         </div>
         <div>
           <label for="fbPart">Which part of the tool?</label>
@@ -1203,10 +1200,10 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </table>
     </div>
 
-    <h2 style="margin-top:36px" id="d-poc">Proof of concept: framework and two working parts</h2>
+    <h2 style="margin-top:36px" id="d-poc">Framework and working parts</h2>
     <p class="prose" style="margin-bottom:16px">The overall framework is the four-stage journey: explore, interpret, plan, and review. Two working parts carry it. For each part, the table records how usability was aimed for and how it will be shown to be realized, or not, during formative evaluation.</p>
     <div class="scroll panel" style="padding:0">
-      <table class="stack"><caption class="sr">Proof of concept</caption>
+      <table class="stack"><caption class="sr">Framework and working parts</caption>
         <thead><tr><th scope="col">Working part</th><th scope="col">General usability aimed for</th><th scope="col">Educational usability aimed for</th><th scope="col">How realization will be shown</th></tr></thead>
         <tbody id="pocRows"></tbody></table>
     </div>
@@ -1282,7 +1279,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
         <thead><tr><th scope="col">Version</th><th scope="col">What changed</th><th scope="col">Prompted by</th></tr></thead>
         <tbody id="revRows"></tbody></table>
     </div>
-    <h2 style="margin-top:36px" id="d-log">Version 1 design decisions</h2>
+    <h2 style="margin-top:36px" id="d-log">Design decisions</h2>
     <div class="scroll panel" style="padding:0">
       <table class="stack"><caption class="sr">Design decision log</caption>
         <thead><tr><th scope="col">Decision</th><th scope="col">Reason</th></tr></thead>
@@ -1296,7 +1293,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
   <div class="vhead"><div class="wrap">
     <p class="crumb">Background, data, and maintenance</p>
     <h1 id="h-about" tabindex="-1">About and Resources</h1>
-    <p>School Data to Action is a Version 1 prototype created for ETEC 511 at the University of British Columbia by Michelle Curtis and Adrian Tugade.</p>
+    <p>School Data to Action was created by Michelle Curtis, an elementary teacher in Ontario. It began as a graduate project at the University of British Columbia.</p>
     <nav class="toc" aria-label="Sections on this page"><button type="button" data-act="jump" data-id="a-dict">Data dictionary</button><button type="button" data-act="jump" data-id="a-data">Dataset</button><button type="button" data-act="jump" data-id="a-maint">Maintenance</button><button type="button" data-act="jump" data-id="a11y">Accessibility</button><button type="button" data-act="jump" data-id="a-refs">References</button></nav>
   </div></div>
 
@@ -1304,7 +1301,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
     <div class="cols2">
       <div class="prose">
         <h2 style="margin-top:0">Project background</h2>
-        <p>One team member’s school is replacing its student information system. That change created an opportunity to ask what educators actually need from school data, independent of any single platform. School Data to Action is a proof of concept that helps educators move from looking at data to understanding its limits and deciding what to do next.</p>
+        <p>Michelle’s school is replacing its student information system. That change created an opportunity to ask what educators actually need from school data, independent of any single platform. School Data to Action helps educators move from looking at data to understanding its limits and deciding what to do next.</p>
         <h2>Intended users</h2>
         <p>Elementary classroom teachers, division leaders, instructional coaches, and administrators who use school data for planning and collaboration, with varying levels of confidence interpreting it.</p>
         <h2>Educational purpose</h2>
@@ -1312,7 +1309,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </div>
       <div class="prose">
         <h2 style="margin-top:0">Scope and limitations</h2>
-        <p><strong>This is a proof of concept, not a finished product.</strong> It demonstrates how a data tool could support careful interpretation and planning. A version for everyday school use would need privacy and security review, testing with many more educators, support for real reporting formats, and ongoing maintenance.</p>
+        <p><strong>What it is, and what it is not.</strong> School Data to Action supports careful interpretation and planning with class summary counts. Before a school adopts it widely, it would benefit from a privacy review, testing with more educators, and support for the reporting formats that school uses.</p>
         <ul>
           <li>Sample data covers three invented Grade 3 classes for one reporting period. Educators can upload summary counts for their own classes.</li>
           <li>It does not replace a student information system, store student records, or connect to other software.</li>
@@ -1347,7 +1344,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
       </div>
       <div class="prose">
         <h2 style="margin-top:0">Report a barrier</h2>
-        <p>If something on the site is hard to use with your setup, describe it in the feedback panel on the Design and Usability page and share it with the team. Include your browser and any assistive technology you use.</p>
+        <p>If something on the site is hard to use with your setup, describe it in the feedback panel on the Design and Usability page and share it with the site’s creator. Include your browser and any assistive technology you use.</p>
       </div>
     </div>
 
@@ -1386,7 +1383,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
           <li><strong>Check the result.</strong> Open the Evidence Explorer and compare the chart, the table, and the selected-strand sentence. All three read from the same data.</li>
           <li><strong>Adjust colours.</strong> Colours live in CSS variables at the top of the stylesheet, such as <code>--met</code> and <code>--ny</code>. Check text contrast after any change.</li>
           <li><strong>Edit wording.</strong> Prompts, lab questions, and the framework tables are stored in arrays in the script, so text can change without touching layout code.</li>
-          <li><strong>Keep a log.</strong> Record each change and its reason in the team’s shared decision log, and update the Version 1 decisions table when a design choice changes.</li>
+          <li><strong>Keep a log.</strong> Record each change and its reason in the decision log, and update the design decisions table when a design choice changes.</li>
         </ol>
       </div>
       <div class="prose">
@@ -1412,7 +1409,7 @@ dialog .row{justify-content:flex-end;margin-top:18px}
 
 <footer>
   <div class="wrap">
-    <span>School Data to Action, Version 1.7, November 2026. A proof of concept for ETEC 511, University of British Columbia. Not a finished product.</span>
+    <span>School Data to Action, Version 2.0, December 2026. Created by Michelle Curtis.</span>
     <span>Sample data is invented. Your data stays on your device. Data informs, and educators decide.</span>
   </div>
 </footer>
@@ -2183,11 +2180,11 @@ const REV = [
   ['1.5', 'Design revisions R01 to R06: count-first strand sentences, missing evidence labelled as no result, a context and limitations panel beside the chart, safer saving with restore after clearing, examples under each planner field, an optional context field, a percentage-point calculator, an alternative-explanations activity, and accessibility fixes.', 'Feedback from three practising teachers during guided walkthroughs.'],
   ['1.6', 'Educators can upload summary counts for their own classes, see patterns with possible next steps they can add to a plan, compare classes in a new School View, and use a Lab that explains instead of grading.', 'Designer review of intended use: teachers and administrators need to work with their own data and leave with actionable next steps.'],
   ['1.7', 'Intra-action section grounded in Barad (2003, 2007) and linked to specific features. Keyboard and screen reader structure checks added; a skip-link focus barrier on first load was found and fixed. Accessibility statement updated with what was and was not verified.', 'Scholarly gap identified in project review; planned accessibility verification.'],
-  ['2.0', 'To be decided.', '<span class="pend">Pending</span> formative usability sessions.']
+  ['2.0', 'Independent release by Michelle Curtis. Proof of concept notices removed and credits updated.', 'The course ended and the site continues as Michelle Curtis’s own project.']
 ];
 $('#revRows').innerHTML = REV.map(([a, b, c]) => `<tr><th scope="row" data-l="Version">${a}</th><td data-l="What changed">${b}</td><td data-l="Prompted by">${c}</td></tr>`).join('');
 $('#logRows').innerHTML = LOG.map(([a, b]) => `<tr><th scope="row" data-l="Decision" style="font-weight:600">${a}</th><td data-l="Reason">${b}</td></tr>`).join('');
-const DTOC = [['d-q','Design question'], ['d-gen','General and educational usability'], ['d-frame','Framework'], ['d-tensions','Tensions'], ['d-config','Configuring the user'], ['d-intra','Intra-action'], ['d-feedback','Feedback'], ['d-us','Specifications'], ['d-poc','Proof of concept'], ['d-eval','Evaluation'], ['d-revisions','Revisions'], ['d-proto','Session protocol'], ['d-rev','Revision log'], ['d-log','Decisions']];
+const DTOC = [['d-q','Design question'], ['d-gen','General and educational usability'], ['d-frame','Framework'], ['d-tensions','Tensions'], ['d-config','Configuring the user'], ['d-intra','Intra-action'], ['d-feedback','Feedback'], ['d-us','Specifications'], ['d-poc','Working parts'], ['d-eval','Evaluation'], ['d-revisions','Revisions'], ['d-proto','Session protocol'], ['d-rev','Revision log'], ['d-log','Decisions']];
 $('#dtoc').innerHTML = DTOC.map(([id, l]) => `<button type="button" data-act="jump" data-id="${id}">${l}</button>`).join('');
 const tocIO = new IntersectionObserver(es => {
   es.forEach(en => { if (!en.isIntersecting) return; $$('#dtoc button').forEach(b => { const on = b.dataset.id === en.target.id; if (on) { b.setAttribute('aria-current', 'true'); const bar = $('#dtoc'); bar.scrollLeft = b.offsetLeft - 24; } else b.removeAttribute('aria-current'); }); });
